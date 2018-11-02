@@ -13,6 +13,7 @@ sudo n stable
 혹시 안되면 apt 저장소 변경
 
 `$ cd /etc/apt/`
+
 `$ vi sources.list`
 
 `:%s/kr.archive.ubuntu.com/ftp.daumkakao.com`
