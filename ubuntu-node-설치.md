@@ -14,6 +14,6 @@ sudo n stable
 `$ cd /etc/apt/`
 `$ vi sources.list`
 
-:%s/kr.archive.ubuntu.com/ftp.daumkakao.com
+`:%s/kr.archive.ubuntu.com/ftp.daumkakao.com`
 
-$ sudo apt-get update; sudo apt-get upgrade -y;
+`$ sudo apt-get update; sudo apt-get upgrade -y;`
