@@ -11,6 +11,7 @@ sudo n stable
 `node -v` 로 확인
 
 혹시 안되면 apt 저장소 변경
+
 `$ cd /etc/apt/`
 `$ vi sources.list`
 
