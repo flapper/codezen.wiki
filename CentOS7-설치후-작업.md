@@ -74,6 +74,8 @@ DNS2=8.8.4.4
 # yum updateinfo list security all
 # yum list-security --security
 # yum update --security
+# vi /etc/ssh/sshd_config
+ PermitRootLogin no
 ```
 
 ## hostname 설정
