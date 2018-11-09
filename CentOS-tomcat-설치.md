@@ -1,27 +1,42 @@
 > [제타위키](https://zetawiki.com/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4_%ED%86%B0%EC%BA%A37_%EC%BB%B4%ED%8C%8C%EC%9D%BC_%EC%84%A4%EC%B9%98) 방식
 
+# CentOS 6 입니다
+
 1. 다운로드
 tomcat.apache.org 가서 왼쪽 메뉴 [Download] 에서 버전 선택
+
 [jdk 버전별 tomcat 종속성](http://tomcat.apache.org/whichversion.html) : 
+
 tomcat9 은 jdk 1.8 이상만 가능
+
 tomcat8 은 jdk 1.7 이상 
+
 tomcat7 은 jdk 1.6 이상
 
 2. [Core] > tar.gz 링크복사
 
 3. /usr/local 로 이동 후 다운로드
+
 `cd /usr/local`
+
 `wget http://apache.tt.co.kr/tomcat/tomcat-8/v8.5.24/bin/apache-tomcat-8.5.24.tar.gz`
 
 4. 압축 해제 및 링크 연결
+
 `tar xvf apache-tomcat-8.5.24.tar.gz`
+
 `ln -s ./apache-tomcat-8.5.24 tomcat`
+
 `rm -f apache-tomcat-8.5.24.tar.gz`
 
 5. 서비스 구성
+
 `touch /etc/init.d/tomcat`
+
 `chmod 755 /etc/init.d/tomcat`
+
 `vi  /etc/init.d/tomcat`
+
 ```
 #!/bin/bash  
 #JAVA_HOME=/usr/java/jdk
@@ -69,6 +84,7 @@ exit 0
 ```
 
 6. 서비스 시작
+
 `service tomcat start`
 
 
