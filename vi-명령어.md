@@ -26,9 +26,9 @@
 
 - 그외 수정후 로그아웃하지 않고 바로 적용
 
-`$ source /etc/bashrc`
+ `$ source /etc/bashrc`
 
-위와 동일한 명령어
+ 위와 동일한 명령어
 
-`$ . /ect/bashrc`
+ `$ . /ect/bashrc`
 
