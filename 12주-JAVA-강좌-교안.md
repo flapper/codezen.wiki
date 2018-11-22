@@ -34,19 +34,20 @@ Custom Tag
 8. 계층형 게시판 실습    
 DB설계    
 코딩
-
-9. 투표 시스템 실습  
-DB설계  
-코딩    
-
-10. 기타 DB 연결 및 Tomcat 응용  
+  
+9. 기타 DB 연결 및 Tomcat 응용  
 Oracle 연결 설정  
 MS-SQL 연결 설정  
 Tomcat 설정
 
-11. UI tools  
+10. UI tools  
 Freemarker  
 Sitemesh  
+
+
+11. 투표 시스템 실습  
+DB설계  
+코딩  
 
 12. 프레임워크와 도구  
 Spring  
