@@ -8,7 +8,7 @@ JDK, Tomcat, Eclipse 설치
 Jsp, Servet 출력하기  
 문법 특징
 
-3. Jsp 기초
+3. Jsp 기초  
 내부객체들   
 Java Beans  
 
