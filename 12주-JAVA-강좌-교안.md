@@ -1,4 +1,4 @@
-## 10주 JAVA 강좌 교안
+## 12주 JAVA 강좌 교안
 
 1. 웹 프로그래밍의 이해  
 JDK, Tomcat, Eclipse 설치
