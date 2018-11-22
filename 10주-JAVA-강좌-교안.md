@@ -48,7 +48,7 @@ Tomcat 설정
 Freemarker  
 Sitemesh  
 
-12. 프레임워크와 도구
+12. 프레임워크와 도구  
 Spring  
 Maven  
 Intellij
