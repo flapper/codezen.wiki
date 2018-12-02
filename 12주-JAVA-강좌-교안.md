@@ -26,7 +26,7 @@ Java, Jsp 기초와 함께 맥락을 이해할 수 있게 실습 위주로 진�
 ---
 
 1. 도구 설치  
-Apache, JDK, Tomcat, Eclipse 설치   
+Apache, Tomcat, JDK, Eclipse 설치   
 [강의 내용 PPT](https://docs.google.com/presentation/d/1wnLKkCEwBBLAE769hw4qlGZVXJ-FjHaMXVXqKPzHuME/edit?usp=sharing)
 
 2. 자바 기초  
