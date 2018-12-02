@@ -18,6 +18,13 @@ Java 라고 되어 있지만 Java 를 중심으로한
 Java, Jsp 기초와 함께 맥락을 이해할 수 있게 실습 위주로 진행합니다.  
 또한 최신 도구들도 함께 실습합니다.
 
+---
+매주 토요일 11시 - 2시  
+종로3가역 육의전 빌딩 4층  
+플랜티 어학원 402호  
+
+---
+
 1. 도구 설치  
 JDK, Tomcat, Eclipse 설치   
 [강의 내용 PPT](https://docs.google.com/presentation/d/1wnLKkCEwBBLAE769hw4qlGZVXJ-FjHaMXVXqKPzHuME/edit?usp=sharing)
