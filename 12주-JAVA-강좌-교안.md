@@ -1,4 +1,4 @@
-## 12주 JAVA 강좌 교안
+## 12주 JAVA 강좌 교안 (계획)
 학원에서 운영하는 일반적인 Java 강좌가 아닌
 왜 이렇게 하는지 설명과 함께 진행합니다.
 20년 넘는 Java 의 역사와 함께 복잡하게 발전하다 보니
@@ -11,6 +11,7 @@ Java, Jsp 기초와 함께 맥락을 이해할 수 있게 실습 위주로 진�
 
 1. 도구 설치  
 JDK, Tomcat, Eclipse 설치   
+[강의 내용](https://docs.google.com/presentation/d/1wnLKkCEwBBLAE769hw4qlGZVXJ-FjHaMXVXqKPzHuME/edit?usp=sharing)
 
 2. 자바 기초  
 정적 페이지, 동적 페이지란?  
