@@ -26,15 +26,15 @@ Java, Jsp 기초와 함께 맥락을 이해할 수 있게 실습 위주로 진�
 ---
 
 1. 도구 설치  
-Apache, Tomcat, JDK, Eclipse 설치   
+Apache, Tomcat,    
 [강의 내용 PPT](https://docs.google.com/presentation/d/1wnLKkCEwBBLAE769hw4qlGZVXJ-FjHaMXVXqKPzHuME/edit?usp=sharing)
 
-2. 자바 기초  
+2. JDK, Eclipse, Character Set
 정적 페이지, 동적 페이지란?  
 Jsp, Servet 출력하기  
-문법 특징
 
 3. Jsp 기초  
+문법 특징
 내부객체들   
 Java Beans  
 
