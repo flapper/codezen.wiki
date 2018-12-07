@@ -32,6 +32,7 @@ Apache, Tomcat,
 2. JDK, Eclipse, Character Set
 정적 페이지, 동적 페이지란?  
 Jsp, Servet 출력하기  
+[강의 내용 PPT](https://docs.google.com/presentation/d/1bw56b0awQrUfEvbNUotTcOYnAct-9ZDhRpk4Yj3mD-o/edit?usp=sharing)
 
 3. Jsp 기초  
 문법 특징
