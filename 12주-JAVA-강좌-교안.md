@@ -26,27 +26,28 @@ Java, Jsp 기초와 함께 맥락을 이해할 수 있게 실습 위주로 진�
 ---
 
 1. 도구 설치  
-Apache, Tomcat,    
+Apache, Tomcat   
 [강의 내용 PPT](https://docs.google.com/presentation/d/1wnLKkCEwBBLAE769hw4qlGZVXJ-FjHaMXVXqKPzHuME/edit?usp=sharing)
 
-2. JDK, Eclipse, Character Set
+2. JDK, Jsp, Character Set
 정적 페이지, 동적 페이지란?  
-Jsp, Servet 출력하기  
-[강의 내용 PPT](https://docs.google.com/presentation/d/1bw56b0awQrUfEvbNUotTcOYnAct-9ZDhRpk4Yj3mD-o/edit?usp=sharing)
+Jsp 출력하기  
+[강의 내용 PPT](https://docs.google.com/presentation/d/1bw56b0awQrUfEvbNUotTcOYnAct-9ZDhRpk4Yj3mD-o/edit?usp=sharing)  
 
-3. Jsp 기초  
-문법 특징
-내부객체들   
+3. Servlet, Eclipse  
+문법 특징  
+내부객체들  
+Eclipse 설치  
+[강의 내용 PPT](https://docs.google.com/presentation/d/16NXJ4njWUobwaSAEOtcEZigWT_o_EXdJIRUY6tcRdew/edit?usp=sharing)  
+
+4. Jsp 문법  
+내부객체  
 Java Beans  
 
-4. 데이터베이스  
+5. 데이터베이스  
 MySql 설치  
 Sql 기본 문법  
 Jdbc 연동  
-
-5. File Upload  
-cos.jar 사용  
-여러파일 업로드  
 
 6. 회원가입과 로그인 실습  
 Session & Cookie 이해  
