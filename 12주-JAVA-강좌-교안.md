@@ -40,8 +40,8 @@ Jsp 출력하기
 Eclipse 설치  
 [강의 내용 PPT](https://docs.google.com/presentation/d/16NXJ4njWUobwaSAEOtcEZigWT_o_EXdJIRUY6tcRdew/edit?usp=sharing)  
 
-4. Jsp 문법  
-내부객체  
+4. Jsp, Java 문법  
+Jsp 내부객체  
 Java Beans  
 
 5. 데이터베이스  
