@@ -9,7 +9,7 @@ Java 라고 되어 있지만 Java 를 중심으로한
 20% 를 다른말로 하면 Front-End 와 Database 도구라고 할 수 있습니다.  
   
 학원에서 운영하는 일반적인 Java 강좌가 아닌
-왜 이렇게 하는지 설명과 함께 진행합니다.
+왜 이렇게 하는지 설명과 함께 진행합니다.  
 20년 넘는 Java 의 역사와 함께 복잡하게 발전하다 보니
 핵심을 놓치는 경우가 많습니다.  
 최신 도구만 알면 될까요?  
@@ -34,17 +34,19 @@ Apache, Tomcat
 Jsp 출력하기  
 [강의 내용 PPT](https://docs.google.com/presentation/d/1bw56b0awQrUfEvbNUotTcOYnAct-9ZDhRpk4Yj3mD-o/edit?usp=sharing)  
 
-3. Servlet, Eclipse  
-문법 특징  
-내부객체들  
-Eclipse 설치  
+3. Servlet, Jsp  
+리눅스(git bash) 에서 tomcat 구동    
+Jsp 의 Servlet 변환
+Jsp 내부객체들  
 [강의 내용 PPT](https://docs.google.com/presentation/d/16NXJ4njWUobwaSAEOtcEZigWT_o_EXdJIRUY6tcRdew/edit?usp=sharing)  
 
-4. Jsp, Java 문법  
-Jsp 내부객체  
-Java Beans  
+4. Eclipse, E-Gov  
+Eclipse 설치
+E-Gov Framework 설치(복사)
+[강의 내용 PPT](https://docs.google.com/presentation/d/1ndWpm_PRChSf19g-x5lHYIbmbw46beJcqUPVxIEAkgI/edit?usp=sharing)  
 
-5. 데이터베이스  
+5. Java Beans, 데이터베이스  
+Java Beans  
 MySql 설치  
 Sql 기본 문법  
 Jdbc 연동  
