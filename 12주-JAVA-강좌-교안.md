@@ -42,7 +42,7 @@ Jsp 내부객체들
 
 4. Eclipse, E-Gov  
 Eclipse 설치
-E-Gov Framework 설치(복사)
+E-Gov Framework 설치(복사)  
 [강의 내용 PPT](https://docs.google.com/presentation/d/1ndWpm_PRChSf19g-x5lHYIbmbw46beJcqUPVxIEAkgI/edit?usp=sharing)  
 
 5. Java Beans, 데이터베이스  
