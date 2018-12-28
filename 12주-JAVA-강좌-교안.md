@@ -48,12 +48,18 @@ Tiles 적용하기
 [강의 내용 PPT](https://docs.google.com/presentation/d/1ndWpm_PRChSf19g-x5lHYIbmbw46beJcqUPVxIEAkgI/edit?usp=sharing)  
 
 5. Java Beans, 데이터베이스  
+Svn  
 Java Beans  
+Maven  
+Spring MVC
+[강의내용 PPT]
+
+6. Database  
 MySql 설치  
 Sql 기본 문법  
 Jdbc 연동  
 
-6. 회원가입과 로그인 실습  
+6-1. 회원가입과 로그인 실습  
 Session & Cookie 이해  
 DB설계  
 코딩  
