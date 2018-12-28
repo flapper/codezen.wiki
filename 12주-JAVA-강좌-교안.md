@@ -58,8 +58,9 @@ Spring MVC
 MySql 설치  
 Sql 기본 문법  
 Jdbc 연동  
+[MariaDB 설치](http://javaplant.tistory.com/31)  
 
-6-1. 회원가입과 로그인 실습  
+6. 회원가입과 로그인 실습  
 Session & Cookie 이해  
 DB설계  
 코딩  
