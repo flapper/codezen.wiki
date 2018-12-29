@@ -52,7 +52,7 @@ Svn
 Java Beans  
 Maven  
 Spring MVC
-[강의내용 PPT]
+[강의내용 PPT](https://docs.google.com/presentation/d/1PVPt5YdqYg4ysyLPsz9EFQqWKOeV6OFWD-pyCWO-D50/edit?usp=sharing)
 
 6. Database  
 MySql 설치  
