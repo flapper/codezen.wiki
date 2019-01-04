@@ -59,6 +59,7 @@ MySql 설치
 Sql 기본 문법  
 Jdbc 연동  
 [MariaDB 설치](http://javaplant.tistory.com/31)  
+[강의내용 PPT](https://docs.google.com/presentation/d/10-SbnOBtT07kYJrkoKr_5pzqDpYbw8wTuQgorCGiS3M/edit?usp=sharing)  
 
 6. 회원가입과 로그인 실습  
 Session & Cookie 이해  
