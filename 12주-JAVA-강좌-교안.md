@@ -65,7 +65,7 @@ Jdbc 연동
 Session & Cookie 이해  
 DB설계  
 코딩  
-[강의내용 PPT]()  
+[강의내용 PPT](준비중...)  
 
 7. Jsp 응용  
 EL  
