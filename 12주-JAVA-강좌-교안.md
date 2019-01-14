@@ -61,36 +61,36 @@ Jdbc 연동
 [MariaDB 설치](http://javaplant.tistory.com/31)  
 [강의내용 PPT](https://docs.google.com/presentation/d/10-SbnOBtT07kYJrkoKr_5pzqDpYbw8wTuQgorCGiS3M/edit?usp=sharing)  
 
-6. 회원가입과 로그인 실습  
+7. 회원가입과 로그인 실습  
 Session & Cookie 이해  
 DB설계  
 코딩  
 [강의내용 PPT](준비중...)  
 
-7. Jsp 응용  
+8. Jsp 응용  
 EL  
 JSTL  
 Custom Tag  
 
-8. 계층형 게시판 실습    
+9. 계층형 게시판 실습    
 DB설계    
 코딩
   
-9. 기타 DB 연결 및 Tomcat 응용  
+10. 기타 DB 연결 및 Tomcat 응용  
 Oracle 연결 설정  
 MS-SQL 연결 설정  
 Tomcat 설정
 
-10. UI tools  
+11. UI tools  
 Freemarker  
 Sitemesh  
 
 
-11. 투표 시스템 실습  
+12. 투표 시스템 실습  
 DB설계  
 코딩  
 
-12. 프레임워크와 도구  
+13. 프레임워크와 도구  
 Spring  
 Maven  
 Intellij
