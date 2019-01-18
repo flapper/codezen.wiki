@@ -61,10 +61,10 @@ Jdbc 연동
 [MariaDB 설치](http://javaplant.tistory.com/31)  
 [강의내용 PPT](https://docs.google.com/presentation/d/10-SbnOBtT07kYJrkoKr_5pzqDpYbw8wTuQgorCGiS3M/edit?usp=sharing)  
 
-7. 회원가입과 로그인 실습  
-Session & Cookie 이해  
-DB설계  
-코딩  
+7. Maria DB 연결  
+공통코드 DB설계  
+DB driver 테스트  
+Java 에서 Jsp 로 값 전달 방법
 [강의내용 PPT](https://docs.google.com/presentation/d/1UCCA2ja5djDscwyV9hsCPei6Qk5ej9sYwO3Ngjch5Xc/edit?usp=sharing)  
 
 8. Jsp 응용  
