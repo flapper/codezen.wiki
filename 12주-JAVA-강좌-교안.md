@@ -65,7 +65,7 @@ Jdbc 연동
 Session & Cookie 이해  
 DB설계  
 코딩  
-[강의내용 PPT](준비중...)  
+[강의내용 PPT](https://docs.google.com/presentation/d/1UCCA2ja5djDscwyV9hsCPei6Qk5ej9sYwO3Ngjch5Xc/edit?usp=sharing)  
 
 8. Jsp 응용  
 EL  
