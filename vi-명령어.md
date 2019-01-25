@@ -24,7 +24,7 @@
 2. set number 를 추가한다. (set nu 도 됨)
 
 
-- 그외 수정후 로그아웃하지 않고 바로 적용
+- bashrc 등 수정후 로그아웃하지 않고 바로 적용하는 방법
 
  `$ source /etc/bashrc`
 
