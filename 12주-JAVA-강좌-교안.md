@@ -67,9 +67,9 @@ DB driver 테스트
 Java 에서 Jsp 로 값 전달 방법  
 [강의내용 PPT](https://docs.google.com/presentation/d/1UCCA2ja5djDscwyV9hsCPei6Qk5ej9sYwO3Ngjch5Xc/edit?usp=sharing)  
 
-8. Join Login
-Session
-Bootstrap
+8. Join Login  
+Session  
+Bootstrap  
 [강의내용 PPT](https://docs.google.com/presentation/d/1LElZ3hwaTcPb5t_5yUwb7J2Q4NBo9dkog72R9iPIUkk/edit?usp=sharing)
 
 8. Jsp 응용  
