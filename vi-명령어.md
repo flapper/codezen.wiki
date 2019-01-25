@@ -30,5 +30,5 @@
 
  위와 동일한 명령어
 
- `$ . /ect/bashrc`
+ `$ . /etc/bashrc`
 
