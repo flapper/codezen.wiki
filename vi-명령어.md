@@ -25,7 +25,5 @@
 
 
 - bashrc 등 수정후 로그아웃하지 않고 바로 적용하는 방법  
- `$ source /etc/bashrc`
- 위와 동일한 명령어
- `$ . /etc/bashrc`
+ `$ source /etc/bashrc` 동일한 명령어 `$ . /etc/bashrc`
 
