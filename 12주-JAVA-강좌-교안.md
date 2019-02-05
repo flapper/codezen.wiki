@@ -72,30 +72,12 @@ Session
 Bootstrap  
 [강의내용 PPT](https://docs.google.com/presentation/d/1LElZ3hwaTcPb5t_5yUwb7J2Q4NBo9dkog72R9iPIUkk/edit?usp=sharing)
 
-8. Jsp 응용  
-EL  
-JSTL  
-Custom Tag  
-
-9. 계층형 게시판 실습    
+9. 게시판 만들기
 DB설계    
-코딩
+목록보기, 쓰기, 수정, 삭제
+[강의내용 PPT](https://docs.google.com/presentation/d/1U6LRkosW0zYZ7JoIq1B720BD0QK6ihzZWJMwsteFKCY/edit?usp=sharing)
   
-10. 기타 DB 연결 및 Tomcat 응용  
-Oracle 연결 설정  
-MS-SQL 연결 설정  
-Tomcat 설정
+10. 계층형 게시판 만들기
+계층형 DB설계
+목록 페이징 처리
 
-11. UI tools  
-Freemarker  
-Sitemesh  
-
-
-12. 투표 시스템 실습  
-DB설계  
-코딩  
-
-13. 프레임워크와 도구  
-Spring  
-Maven  
-Intellij
