@@ -4,7 +4,7 @@ Java 라고 되어 있지만 Java 를 중심으로한
 80% 의 내용은 일반적으로 Java 를 쓴다면 같이 써야하는 것들이고  
 나머지는 상황에 맞게 다르게 써도 됩니다.  
 예를 들어 80%에 속하는 것들은 spring, tomcat, eclipse, maven 정도이고  
-20% 에 속하는 것들은 Freemarker, Mysql 등입니다.  
+20% 에 속하는 것들은 JSTL, Mysql 등입니다.  
 80% 를 다른말로 하면 Back-End 도구  
 20% 를 다른말로 하면 Front-End 와 Database 도구라고 할 수 있습니다.  
   
