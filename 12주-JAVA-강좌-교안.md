@@ -74,7 +74,7 @@ Bootstrap
 
 9. 게시판 만들기
 DB설계    
-목록보기, 쓰기, 수정, 삭제
+목록보기, 쓰기, 수정, 삭제  
 [강의내용 PPT](https://docs.google.com/presentation/d/1U6LRkosW0zYZ7JoIq1B720BD0QK6ihzZWJMwsteFKCY/edit?usp=sharing)
   
 10. API 활용  
