@@ -77,7 +77,8 @@ DB설계
 목록보기, 쓰기, 수정, 삭제
 [강의내용 PPT](https://docs.google.com/presentation/d/1U6LRkosW0zYZ7JoIq1B720BD0QK6ihzZWJMwsteFKCY/edit?usp=sharing)
   
-10. 계층형 게시판 만들기
-계층형 DB설계
-목록 페이징 처리
+10. API 활용  
+공공데이터란?  
+Github 소스 다운로드  
+
 
