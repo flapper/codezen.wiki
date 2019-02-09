@@ -80,5 +80,7 @@ DB설계
 10. API 활용  
 공공데이터란?  
 Github 소스 다운로드  
+[강의내용 PPT](https://docs.google.com/presentation/d/1DZYS5yTpUV4ligcUCdEtJ_VGewF9_vg1St7BEVVTge0/edit?usp=sharing)  
+
 
 
