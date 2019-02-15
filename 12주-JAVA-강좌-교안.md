@@ -82,5 +82,8 @@ DB설계
 Github 소스 다운로드  
 [강의내용 PPT](https://docs.google.com/presentation/d/1DZYS5yTpUV4ligcUCdEtJ_VGewF9_vg1St7BEVVTge0/edit?usp=sharing)  
 
-
-
+11. 게시판 수정  
+Git Clone 을 통한 Import  
+Spring 구조 파악  
+코딩 실습  
+[강의내용 PPT]()
