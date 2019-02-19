@@ -87,3 +87,7 @@ Git Clone 을 통한 Import
 Spring 구조 파악  
 코딩 실습  
 [강의내용 PPT](https://docs.google.com/presentation/d/1XlYLJlL_ze3OwJkMxxWlNa4xv2_R7ijtNxiZODx4-D4/edit?usp=sharing)
+
+12. 게시판 수정
+코딩 실습  
+[강의내용 PPT]()
