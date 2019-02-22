@@ -88,6 +88,11 @@ Spring 구조 파악
 코딩 실습  
 [강의내용 PPT](https://docs.google.com/presentation/d/1XlYLJlL_ze3OwJkMxxWlNa4xv2_R7ijtNxiZODx4-D4/edit?usp=sharing)
 
-12. 게시판 수정
+12. Spring Boot
+게시판 수정  
 코딩 실습  
+Spring Boot  
+Freemarker  
+MyBatis Java Api  
+VS Code  
 [강의내용 PPT](https://docs.google.com/presentation/d/1UhiaflhXCkv1FhB4d-KXrGXujB5Atky_GomGPdCVQc0/edit?usp=sharing)
