@@ -90,4 +90,4 @@ Spring 구조 파악
 
 12. 게시판 수정
 코딩 실습  
-[강의내용 PPT]()
+[강의내용 PPT](https://docs.google.com/presentation/d/1UhiaflhXCkv1FhB4d-KXrGXujB5Atky_GomGPdCVQc0/edit?usp=sharing)
