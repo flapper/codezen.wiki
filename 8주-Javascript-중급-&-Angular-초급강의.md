@@ -24,12 +24,14 @@ Js 를 잘알고 Angular 만 배우고 싶다 ( Js 도 기초부터 같이 배�
 이번 과정에서는 Js 와 함께 Angular 앱 제작까지 진행할 예정으로 다음의 커리큘럼으로 학습할 예정입니다.  
 Js 를 잘 이해하면 Angular 뿐 아니라 다른 Front-End 도구 또한 잘 적응할 수 있습니다.  
 
-- 1일
+- 0일
 O.T 및 조편성
-- 2일
+- 1일
 Function, Array, Object
-- 3일
+- 2일
 jQuery, Ajax, Json
+- 3일
+Css, Scss
 - 4일
 중간 Hackathon
 - 5일
