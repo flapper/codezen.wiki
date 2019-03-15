@@ -29,11 +29,11 @@ Js 를 잘 이해하면 Angular 뿐 아니라 다른 Front-End 도구 또한 잘
 - 0일
 O.T 및 조편성
 - 1일
-Function, Array, Object
+Markdown, Firebase,
 - 2일
-jQuery, Ajax, Json
+Function, Array, Object
 - 3일
-Css, Scss
+jQuery, Ajax, Json, Scss
 - 4일
 중간 Hackathon
 - 5일
