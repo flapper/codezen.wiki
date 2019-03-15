@@ -26,22 +26,22 @@ Js 를 잘알고 Angular 만 배우고 싶다 ( Js 도 기초부터 같이 공�
 Js 를 잘 이해하면 Angular 뿐 아니라 다른 Front-End 도구 또한 잘 적응할 수 있습니다.  
 ## 첫날 오리엔테이션은 전체 과정 및 과업수행(해커톤)을 위해 꼭 필요하고 중요하므로 반드시 참석해야합니다. 
 
-- 0일
+- 0일  
 O.T 및 조편성
-- 1일
-Markdown, Firebase
-- 2일
-Function, Array, Object
-- 3일
+- 1일  
+Markdown, Firebase, Function  
+- 2일  
+Array, Object  
+- 3일  
 jQuery, Ajax, Json, Scss
-- 4일
+- 4일  
 중간 Hackathon
-- 5일
+- 5일  
 Typescript, Node.js, Angular CLI
-- 6일
+- 6일  
 Directives, Service & Routing
-- 7일
+- 7일  
 Ionic Framework
-- 8일
+- 8일  
 최종 Hackathon
 
