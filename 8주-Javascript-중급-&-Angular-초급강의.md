@@ -30,14 +30,16 @@ Js 를 잘 이해하면 Angular 뿐 아니라 다른 Front-End 도구 또한 잘
 O.T 및 조편성
 - 1일  
 Markdown, Firebase  
-[강의안](https://codezen2019js.slack.com/files/UGY5WH98B/FGYTG6BFC/1_______)
+[강의안](https://slack-files.com/TGVSRF0E4-FH1GQNPDL-682feda5bb)  
 - 2일  
 Function, Array, Object  
-[강의안](https://codezen2019js.slack.com/files/UGY5WH98B/FH1GQNPDL/2_______)
+[강의안](https://slack-files.com/TGVSRF0E4-FH1GQNPDL-682feda5bb)  
 - 3일  
-jQuery, Ajax, Json, Scss
+jQuery, Ajax, Json, Scss  
+[강의안](https://slack-files.com/TGVSRF0E4-FHEDKKL4X-ac12ed6efb)  
 - 4일  
-중간 Hackathon
+중간 Hackathon  
+[강의안](https://slack-files.com/TGVSRF0E4-FHA9FJSAV-46be967413)  
 - 5일  
 Typescript, Node.js, Angular CLI
 - 6일  
