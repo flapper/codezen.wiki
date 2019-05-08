@@ -102,7 +102,6 @@ Alt+F8
 - CMD context menu  
 https://www.windowscentral.com/add-open-command-window-here-back-context-menu-windows-10  
 위 방법은 정석대로 하는 것  
-  
 아래 코드 아무이름.reg 파일로 저장해서 실행하면 한방에 끝  
 https://gist.github.com/flapper/eb2e1157b7d614e3844a981bad9fbb9a  
   
