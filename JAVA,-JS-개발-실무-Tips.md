@@ -110,7 +110,7 @@ https://gist.github.com/flapper/eb2e1157b7d614e3844a981bad9fbb9a
 ********************************************************  
 - 정규식  
 바꿀것 : `P_AAA` ==> `I_AAA`  
-바꾸지 않을 것 : `P_IP_PRSN`  
+바꾸지 않을 것 : `IP_PRSN`  
 정규식(이클립스) : `\bP_` ==> `I_`  
 참고 : https://www.regextester.com/95367  
   
