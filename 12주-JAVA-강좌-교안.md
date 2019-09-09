@@ -25,16 +25,16 @@ Java, Jsp 기초와 함께 맥락을 이해할 수 있게 실습 위주로 진�
 
 ---
 
-1. 도구 설치  
-Apache, Tomcat   
+1. 웹서버 맛보기  
+Apache, Tomcat, Open JDK  
 [강의 내용 PPT](https://docs.google.com/presentation/d/1wnLKkCEwBBLAE769hw4qlGZVXJ-FjHaMXVXqKPzHuME/edit?usp=sharing)
 
-2. JDK, Jsp, Character Set
+2. Jsp, Character Set  
 정적 페이지, 동적 페이지란?  
 Jsp 출력하기  
 [강의 내용 PPT](https://docs.google.com/presentation/d/1bw56b0awQrUfEvbNUotTcOYnAct-9ZDhRpk4Yj3mD-o/edit?usp=sharing)  
 
-3. Servlet, Jsp  
+3. Servlet과 Jsp 차이점    
 리눅스(git bash) 에서 tomcat 구동    
 Jsp 의 Servlet 변환
 Jsp 내부객체들  
