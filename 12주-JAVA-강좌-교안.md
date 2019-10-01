@@ -47,7 +47,7 @@ egov web project 만들기
 Tiles 적용하기  
 [강의 내용 PPT](https://docs.google.com/presentation/d/1ndWpm_PRChSf19g-x5lHYIbmbw46beJcqUPVxIEAkgI/edit?usp=sharing)  
 
-5.Svn  
+5. Svn  
 Java Beans  
 Lombok  
 Maven  
