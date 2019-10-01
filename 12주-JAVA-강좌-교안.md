@@ -47,11 +47,10 @@ egov web project 만들기
 Tiles 적용하기  
 [강의 내용 PPT](https://docs.google.com/presentation/d/1ndWpm_PRChSf19g-x5lHYIbmbw46beJcqUPVxIEAkgI/edit?usp=sharing)  
 
-5. Java Beans, 데이터베이스  
-Svn  
+5.Svn  
 Java Beans  
+Lombok  
 Maven  
-Spring MVC  
 [강의내용 PPT](https://docs.google.com/presentation/d/1PVPt5YdqYg4ysyLPsz9EFQqWKOeV6OFWD-pyCWO-D50/edit?usp=sharing)
 
 6. Database  
