@@ -41,7 +41,7 @@ jQuery, Ajax, Json, Scss
 중간 Hackathon  
 [강의안](https://app.slack.com/docs/TGVSRF0E4/F018A3UAEMA?origin_team=TGVSRF0E4&origin_channel=CGYLVJXNF)  
 - 5일  
-Typescript, Node.js, Angular CLI
+Typescript, Node.js, Angular CLI  
 [강의안](https://app.slack.com/docs/TGVSRF0E4/F0184641E6P)  
 - 6일  
 Directives, Service & Routing
