@@ -17,7 +17,7 @@ CSS 를 전혀 모른다 (class 라는 용어를 들어본 적이 없다)
 Js 를 잘알고 Angular 만 배우고 싶다 ( Js 도 기초부터 같이 공부합니다)  
 주말엔 놀아야한다고 생각하는 사람  
 
-- 쉽게 말하면 프로그램 입문자는 배우기 어렵고 그렇다고 너무 경험이 많은 개발자에게 필요한 것도 아닙니다.  
+- 쉽게 말하면 프로그램 입문자가 아닌 초보자에게 적당합니다.  
 다만 실무가 많이 포함된 강의이므로 혼자 책보고 조금 공부한 경우 또는 이론위주 학원에서 배웠다면 다시 한번 공부하는 것도 좋습니다.  
 특히 조별 모임 및 Hackathon 과제 수행으로 실전 경험을 쌓을 수 있습니다.  
 ---  
@@ -30,19 +30,19 @@ Js 를 잘 이해하면 Angular 뿐 아니라 다른 Front-End 도구 또한 잘
 O.T 및 조편성
 - 1일  
 Markdown, Firebase  
-[강의안](https://slack-files.com/TGVSRF0E4-FH1GQNPDL-682feda5bb)  
 [강의안](https://app.slack.com/docs/TGVSRF0E4/F0183TPRLHG)  
 - 2일  
 Function, Array, Object  
-[강의안](https://slack-files.com/TGVSRF0E4-FH1GQNPDL-682feda5bb)  
+[강의안](https://app.slack.com/docs/TGVSRF0E4/F018A5H0DBN)  
 - 3일  
 jQuery, Ajax, Json, Scss  
-[강의안](https://slack-files.com/TGVSRF0E4-FHEDKKL4X-ac12ed6efb)  
+[강의안](https://app.slack.com/docs/TGVSRF0E4/F018A5HF2TW)  
 - 4일  
 중간 Hackathon  
-[강의안](https://slack-files.com/TGVSRF0E4-FHA9FJSAV-46be967413)  
+[강의안](https://app.slack.com/docs/TGVSRF0E4/F018A3UAEMA?origin_team=TGVSRF0E4&origin_channel=CGYLVJXNF)  
 - 5일  
 Typescript, Node.js, Angular CLI
+[강의안](https://app.slack.com/docs/TGVSRF0E4/F0184641E6P)  
 - 6일  
 Directives, Service & Routing
 - 7일  
