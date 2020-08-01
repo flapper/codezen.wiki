@@ -31,6 +31,7 @@ O.T 및 조편성
 - 1일  
 Markdown, Firebase  
 [강의안](https://slack-files.com/TGVSRF0E4-FH1GQNPDL-682feda5bb)  
+[강의안](https://app.slack.com/docs/TGVSRF0E4/F0183TPRLHG)  
 - 2일  
 Function, Array, Object  
 [강의안](https://slack-files.com/TGVSRF0E4-FH1GQNPDL-682feda5bb)  
